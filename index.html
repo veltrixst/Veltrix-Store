@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veltrix Store</title>
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:Arial, sans-serif;
+background:linear-gradient(135deg,#020617,#0f172a);
+color:white;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:40px 20px;
+}
+
+header h1{
+font-size:40px;
+background:linear-gradient(90deg,#22c55e,#3b82f6);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+/* GRID RESPONSIVE REAL */
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:25px;
+padding:30px;
+max-width:1200px;
+margin:auto;
+}
+
+/* TARJETAS PREMIUM */
+
+.card{
+background:rgba(255,255,255,0.05);
+border-radius:20px;
+padding:25px;
+text-align:center;
+backdrop-filter:blur(15px);
+transition:.4s;
+position:relative;
+overflow:hidden;
+}
+
+.card::before{
+content:"";
+position:absolute;
+width:150%;
+height:150%;
+background:linear-gradient(120deg,transparent,rgba(255,255,255,0.15),transparent);
+transform:rotate(25deg);
+top:-120%;
+left:-120%;
+transition:.7s;
+}
+
+.card:hover::before{
+top:100%;
+left:100%;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 25px 50px rgba(0,0,0,0.7);
+}
+
+.icon{
+width:80px;
+margin-bottom:15px;
+}
+
+/* TEXTOS */
+
+.service{
+font-size:22px;
+font-weight:bold;
+margin-bottom:12px;
+}
+
+.price{
+font-size:28px;
+color:#22c55e;
+font-weight:bold;
+margin-bottom:20px;
+text-shadow:0 0 12px rgba(34,197,94,.7);
+}
+
+/* BOTON COMPRA */
+
+.btn{
+display:inline-block;
+padding:12px 24px;
+border-radius:30px;
+background:linear-gradient(90deg,#22c55e,#16a34a);
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px #22c55e;
+}
+
+/* METODOS DE PAGO */
+
+.pay{
+text-align:center;
+margin:50px 20px;
+}
+
+.pay h2{
+margin-bottom:20px;
+color:#3b82f6;
+}
+
+.pay-box{
+background:rgba(255,255,255,0.05);
+padding:25px;
+border-radius:15px;
+display:inline-block;
+}
+
+/* BOTON WHATSAPP FLOTANTE */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25d366;
+width:60px;
+height:60px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:30px;
+color:white;
+text-decoration:none;
+box-shadow:0 0 20px #25d366;
+transition:.3s;
+}
+
+.whatsapp:hover{
+transform:scale(1.15);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+color:#94a3b8;
+}
+
+/* RESPONSIVE EXTRA */
+
+@media(max-width:600px){
+header h1{font-size:28px;}
+.price{font-size:24px;}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Precios de Servicios de Streaming</h1>
+</header>
+
+<div class="container">
+
+<!-- TEMPLATE CARD -->
+
+<div class="card">
+<img class="icon" src="imagenes/netflix.png">
+<div class="service">Netflix Premium</div>
+<div class="price">Q45 / mes<br>Q140 / 4 meses</div>
+<a class="btn" href="https://wa.me/50231508262?text=Quiero%20Netflix">Comprar</a>
+</div>
+
+<div class="card">
+<img class="icon" src="imagenes/spotify.png">
+<div class="service">Spotify</div>
+<div class="price">Q45/al correo mio<br>Q55/correo personal</div>
+<a class="btn" href="https://wa.me/50231508262?text=Quiero%20Spotify">Comprar</a>
+</div>
+
+<div class="card">
+<img class="icon" src="imagenes/youtube.png">
+<div class="service">YouTube Premium</div>
+<div class="price">Q40 / mes</div>
+<a class="btn" href="https://wa.me/50231508262?text=Quiero%20YouTube">Comprar</a>
+</div>
+
+<div class="card">
+<img class="icon" src="imagenes/prime.png">
+<div class="service">Amazon Prime</div>
+<div class="price">Q30 / mes</div>
+<a class="btn" href="https://wa.me/50231508262?text=Quiero%20Prime">Comprar</a>
+</div>
+
+<div class="card">
+<img class="icon" src="imagenes/disney.png">
+<div class="service">Disney+</div>
+<div class="price">Q35 / mes</div>
+<a class="btn" href="https://wa.me/50231508262?text=Quiero%20Disney">Comprar</a>
+</div>
+
+<div class="card">
+<img class="icon" src="imagenes/hbo.png">
+<div class="service">HBO Max</div>
+<div class="price">Q30 / mes</div>
+<a class="btn" href="https://wa.me/50231508262?text=Quiero%20HBO">Comprar</a>
+</div>
+
+<div class="card">
+<img class="icon" src="imagenes/vix.png">
+<div class="service">VIX</div>
+<div class="price">Q30 / mes</div>
+<a class="btn" href="https://wa.me/50231508262?text=Quiero%20VIX">Comprar</a>
+</div>
+
+<div class="card">
+<img class="icon" src="imagenes/paramount.png">
+<div class="service">Paramount+</div>
+<div class="price">Q30 / mes</div>
+<a class="btn" href="https://wa.me/50231508262?text=Quiero%20Paramount">Comprar</a>
+</div>
+
+<div class="card">
+<img class="icon" src="imagenes/crunchyroll.png">
+<div class="service">Crunchyroll</div>
+<div class="price">Q35 / mes</div>
+<a class="btn" href="https://wa.me/50231508262?text=Quiero%20Crunchy">Comprar</a>
+</div>
+
+<div class="card">
+<img class="icon" src="imagenes/appletv.png">
+<div class="service">Apple TV+</div>
+<div class="price">Q40 / mes</div>
+<a class="btn" href="https://wa.me/50231508262?text=Quiero%20Apple">Comprar</a>
+</div>
+
+</div>
+<!-- METODOS DE PAGO -->
+
+<div class="pay">
+<h2>Métodos de Pago</h2>
+<div class="pay-box">
+<p><strong>Transferencia Bancaria</strong></p>
+<p>No. Cuenta: 1270787946
+<p>Cuenta Monetaria
+<p>Camey Aguilar Ana Abigayl
+
+</p>
+</p>
+</p>
+<p>Banco Industrial</p>
+</div>
+</div>
+
+<!-- BOTON WHATSAPP FLOTANTE -->
+
+<a class="whatsapp" href="https://wa.me/50231508262">💬</a>
+
+<footer>
+StreamVault © 2026
+</footer>
+
+</body>
+</html>
